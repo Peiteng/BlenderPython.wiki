@@ -1,0 +1,1 @@
+These codes show some examples how to export models in python for blender.
